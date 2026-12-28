@@ -2,7 +2,7 @@
 
 **`Desenvolvedor de Software Júnior` · JavaScript · React · Node.js · SQL**
 
-Sou de São Paulo e curso **Análise e Desenvolvimento de Sistemas na FATEC-SP** (conclusão prevista para o fim de 2026). Fiz o curso profissionalizante de **Desenvolvimento Web Full Stack na Trybe** e tenho formações complementares em Informática e Eletrônica (ETEC).
+Sou de São Paulo e cursei **Análise e Desenvolvimento de Sistemas na FATEC-SP**. Fiz o curso profissionalizante de **Desenvolvimento Web Full Stack na Trybe** e tenho formações complementares em Informática e Eletrônica (ETEC).
 
 Trabalho em uma startup de tecnologia desde o estágio técnico (AWS, Docker, integrações de APIs, revisão e alteração de código) e agora quero focar no desenvolvimento de software. **Busco uma vaga de Desenvolvedor Júnior** (front-end com React, back-end com Node.js ou full stack), preferencialmente remota.
 
